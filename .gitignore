@@ -1,15 +1,16 @@
-# SDD short-lived artifacts (each plan's task briefs, reports, review packages, ledger)
-.superpowers/sdd/
-
-# Python
 __pycache__/
 *.pyc
 .pytest_cache/
 *.egg-info/
+.venv/
+.skill-forge-baseline.json
+.skill-forge-baseline.*.tmp
+.skill-forge-snapshot-SKILL.md
 
-# Local-only agent artifacts
-C:\Temp\
-
-# Editor
-.vscode/
-.idea/
+# skill-forge's own run artifacts. The deployed skill dir IS this repo
+# (junction), so a run whose --skill points here — including a run
+# against skill-forge itself — drops its output in the working tree.
+audit-report.md
+best.md
+proposed.md
+skillopt-benchmark.jsonl

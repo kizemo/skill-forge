@@ -99,7 +99,7 @@
 
 1. ~~`docs/SKILL-DESIGN-GUIDE.md` 自述数字过期~~ — **已修（2026-12-30 后续轮）**：英中双语共 40 处替换（`SKILL.md` 974 词/正文 921 词 94 行、description 19 词行 4-6、3 条 triggers、5 正例、index 97 tok/load 1,604 tok、gotcha 6/5/8 等），详见 `docs/XFAMILY-EVAL-2026-12-30.md` § 1。
 2. ~~跨模型族 eval 无证据~~ — **已补（2026-12-30 后续轮）**：DeepSeek-Flash / qwen4-max / MiniMax-M4 三族 × good/padded/bad 三候选共 9 次实测，裁决一致（good/padded accept rc=0、bad refuse rc=2）且三族均为 good > padded，详见 `docs/XFAMILY-EVAL-2026-12-30.md` § 2。
-3. git 提交仍由用户决定（本轮零 git 写）。
+3. ~~git 提交仍由用户决定（本轮零 git 写）~~ — **已完成（2026-12-31 收口轮）**：commit/push 到 GitHub + README 同步，详见 `docs/CLOSEOUT-2026-12-31.md`。
 
 ## 7. 回归命令
 
